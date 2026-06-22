@@ -1,0 +1,317 @@
+.product-details{
+	overflow:hidden;
+}
+.product-details {
+    margin: 40px 0 70px 0;
+    overflow: hidden;
+    
+    padding: 0 25px 0 25px;
+  }
+  
+.view-product {
+    position: relative;
+    border: 1px solid red;
+    border-radius: 3px;
+  }
+  .view-product img {
+    height: 550px;
+    width: 100%;
+    margin: 10px 0 4px 0;
+  }
+  .view-product h3 {
+    background: #FE980F;
+    bottom: 0;
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 0;
+    padding: 8px 20px;
+    position: absolute;
+    right: 0;
+  }
+  .product-information {
+    border: 1px solid red;
+    border-radius: 5px;
+    background-color: #cfcecc;
+    overflow: hidden;
+    padding: 30px 0 95px 40px;
+    position: relative;
+  }
+  
+  .newarrival{
+      position:absolute;
+      top:0;
+      left:0
+  }
+  
+  .product-information h2 {
+    color: #363432;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    margin-top: 0;
+  }
+  
+  .product-information p {
+    color: #696763;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 5px;
+  }
+  
+  .product-information span {
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-top: 18px;
+  }
+  
+  .product-information span span {
+    color: #FE980F;
+    float: left;
+    font-family: 'Roboto', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-right: 20px;
+    margin-top: 0px;
+  }
+  .product-information span input {
+    border: 1px solid #DEDEDC;
+    color: #696763;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    height: 33px;
+    outline: medium none;
+    text-align: center;
+    width: 50px;
+  }
+  
+  .product-information span label {
+    color: #696763;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    margin-right: 5px;
+  }
+  .share11 {
+    margin-top: 15px;
+  }
+  
+  
+  .cart11 {
+    background: red;
+    border: 0 none;
+    border-radius: 0;
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    margin-bottom: 10px;
+    height: 50px;
+  }
+  .cart11 a{
+    color: #FFFFFF;
+  }
+   .cart11 a:hover{
+        color: black;
+    }
+   
+    .category-tab {
+        overflow: hidden;
+      }
+      
+      .category-tab ul {
+        background: #40403E;
+        border-bottom: 1px solid #FE980F;
+        list-style: none outside none;
+        margin: 0 0 10px;
+        padding: 10px;
+        width: 100%;
+        justify-content: center;
+      }
+      
+      .category-tab ul li a {
+        border: 0 none;
+        border-radius: 0;
+        color: #B3AFA8;
+        display: block;
+        font-family: 'Roboto', sans-serif;
+        font-size: 14px;
+        text-transform: uppercase;
+      }
+      
+      .category-tab ul  li  a:hover{
+          background:#FE980F;
+          color:#fff;
+      }
+      
+      .nav-tabs  li.active  a, .nav-tabs  li.active  a:hover, .nav-tabs  li.active  a:focus {
+        -moz-border-bottom-colors: none;
+        -moz-border-left-colors: none;
+        -moz-border-right-colors: none;
+        -moz-border-top-colors: none;
+        background-color: #FE980F;
+        border:0px;
+        color: #FFFFFF;
+        cursor: default;
+        margin-right:0;
+        margin-left:0;
+      }
+      
+      .nav-tabs  li  a {
+        border: 1px solid rgba(0, 0, 0, 0);
+        border-radius: 4px 4px 0 0;
+        line-height: 1.42857;
+        margin-right:0;
+      }
+      
+.tab-detail{
+    height: 580px;
+}    
+.tab{
+    background-color: #ff0303;
+    padding: 12px 0 ;
+    margin-top: 25px;
+    text-align: center;
+  }
+  .tab a{
+    margin: 0 5px;
+    background: #eee;
+    border-radius: 2px;
+    padding: 10px 13px;
+    transition: all 0.3s;
+    font-size: 17px;
+    font-weight: 600;
+    width: 200px;   
+  }
+  .tab .active,
+  .tab a:hover{
+    cursor: pointer;
+    background: #bbb;
+    color: #fff;
+  }
+  .details{
+    text-align: center;
+    /* margin-top: 20px; */
+    border: 1px solid #fff;
+    background: #a4a3a3;
+    padding: 25px 0;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s;
+    border: 1PX solid red;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+  }
+  .details.show-content{
+    opacity: 1;
+    visibility: visible;
+  }
+  .content-block{
+    position: relative;
+  }
+  .sa{
+    width: 30%;
+    margin-left: 35%;
+    margin-top: 30px;
+  }
+  @import url(//netdna.bootstrapcdn.com/font-awesome/3.2.1/css/font-awesome.css);
+
+  fieldset, label { margin: 0; padding: 0; }
+  
+  
+  /****** Style Star Rating Widget *****/
+  
+  .rating1 { 
+    border: none;
+    float: left;
+  }
+  
+  .rating1 > input { display: none; } 
+  .rating1 > label:before { 
+    margin: 5px;
+    font-size: 1.25em;
+    font-family: FontAwesome;
+    display: inline-block;
+    content: "\f005";
+  }
+  
+  .rating1 > .half:before { 
+    content: "\f089";
+    position: absolute;
+  }
+  
+  .rating1 > label { 
+    color: #ddd; 
+   float: right; 
+  }
+  
+  /***** CSS Magic to Highlight Stars on Hover *****/
+  
+  .rating1 > input:checked ~ label, /* show gold star when clicked */
+  .rating1:not(:checked) > label:hover, /* hover current star */
+  .rating1:not(:checked) > label:hover ~ label { color: #FFD700;  } /* hover previous stars in list */
+  
+  .rating1 > input:checked + label:hover, /* hover current star when changing rating */
+  .rating1 > input:checked ~ label:hover,
+  .rating1 > label:hover ~ input:checked ~ label, /* lighten current selection */
+  .rating1 > input:checked ~ label:hover ~ label { color: #FFED85;  } 
+.product-similar{
+    width: 100%;
+    padding: 40px 20px 40px 20px;
+    background: white;
+    text-align: center;
+}
+.product-similar div h2{
+    background-color: RED;
+    PADDING: 10PX 0 0 0;
+    margin: 0 5px 0 -5px;
+}  
+.product-similar div h2 strong{
+    font-family: Bradley Hand ,Brush Script MT, Comic Sans MS;
+    font-size: 40px;
+}
+.your-class{
+    width: 100%;
+    padding: 40px 20px 40px 20px;
+    background: #757575;
+    border: 1PX solid red;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+.slick-initialized .slick-slide{
+    margin: 0 10px;
+}
+
+.slick-arrow3{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #B3AFA8;
+    border: 1px solid rgb(32, 32, 32);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    line-height: 1;
+    z-index: 5;
+    transition: all 0.2s linear;
+}
+.slick-arrow3:hover{
+    color: white;
+    background-color: red;
+}
+.slick-prev{
+
+    left: 0;
+
+
+}
+
+.slick-next{
+ 
+    right: 0;
+  
+}
